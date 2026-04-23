@@ -1,0 +1,122 @@
+📘 AI COURSE NOTES (DAY 1–7 MASTER SUMMARY)
+📅 DAY 1 — AI Basics (Mental Model)
+🧠 Core idea:
+User → AI Model → Tools → Output
+Key concepts:
+AI = “brain”
+Prompt = instruction
+Agent = AI + tools + decision making
+Goal:
+
+Understand that different AIs give different answers. chosen AIs CHATGPT for giving answers of prompt
+GROK for making profesfoinal prompt for a basic idea
+MERLIN for checking info
+
+📅 DAY 2 — Prompt Engineering
+🧠 Best prompt structure:
+ROLE → TASK → CONTEXT → OUTPUT FORMAT → CONSTRAINTS
+Example:
+
+Act as a business analyst. Analyze tiffin business in Mumbai. Give structured output. Be realistic.
+
+Key learning:
+
+👉 Better prompt = better AI output
+
+📅 DAY 3 — Setup Environment
+🧰 Tools installed:
+Python → runs code
+Visual Studio Code → write/run code
+Git → track code versions
+Ollama → run AI locally
+🧪 Test commands (CMD):
+python --version
+git --version
+📂 How to run Python code:
+Method 1 (CMD):
+cd D:\AI_Project
+python file_name.py
+Method 2 (VS Code):
+open file
+click ▶ Run
+📅 DAY 4 — Python Basics
+🧠 Concepts:
+Variables:
+product = "AI business"
+Functions:
+def analyze(product):
+    return product + " has potential"
+Lists:
+items = ["AI", "tiffin", "app"]
+Run code:
+python file.py
+📅 DAY 5 — Local AI (Ollama)
+Run AI model:
+ollama run mistral
+
+Then chat inside terminal.
+
+Exit:
+
+/bye
+Idea:
+
+You now have offline AI running on your PC
+
+📅 DAY 6 — Model Comparison
+
+Run:
+
+ollama run mistral
+ollama run codellama
+Compare:
+speed ⚡
+reasoning 🧠
+coding ability 💻
+Insight:
+
+👉 Different models = different strengths
+
+📅 DAY 7 — Python + AI Integration
+⚠️ LOCAL AI METHOD (NO API KEY)
+Step 1 — Start Ollama server
+ollama run mistral
+
+(then open new terminal)
+
+Step 2 — Install requests
+pip install requests
+Step 3 — Python code (AI call)
+import requests
+
+prompt = "Explain AI agents simply"
+
+response = requests.post(
+    "http://localhost:11434/api/generate",
+    json={
+        "model": "mistral",
+        "prompt": prompt,
+        "stream": False
+    }
+)
+
+print(response.json()["response"])
+Step 4 — Run file
+python file.py
+🧠 FINAL MASTER FLOW
+You now understand:
+Prompt → AI Model → Response
+
+AND
+
+Python → Local Server (Ollama) → AI Model → Output
+🚀 What you actually learned (REAL SKILL)
+
+You now know:
+
+AI prompting
+Python basics
+Running scripts
+Local AI systems
+AI integration (no API)
+Model comparison
